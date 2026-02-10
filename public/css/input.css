@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwind variants;
+
+@font-face {
+  font-family: "Sans-Regular";
+  src: url(../fonts/Sans-Regular.ttf);
+}
+
+@font-face {
+  font-family: "Sans-Medium";
+  src: url(../fonts/Sans-Medium.ttf);
+}
+
+@font-face {
+  font-family: "Sans-DemiBold";
+  src: url(../fonts/Sans-DemiBold.ttf);
+}
+
+@font-face {
+  font-family: "Sans-Bold";
+  src: url(../fonts/Sans-Bold.ttf);
+}
+
+body {
+  @apply w-full h-screen flex items-center font-Sans-Regular justify-center bg-blue-600;
+}
+
+.card {
+  @apply child:flex child:items-center child:gap-2 py-10 flex items-center flex-col gap-4 justify-center w-[500px] p-4 bg-white rounded shadow-2xl;
+}
+
+.title {
+  @apply text-zinc-500
+}
